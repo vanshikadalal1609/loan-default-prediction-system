@@ -1,0 +1,10 @@
+# Use a realised repayment target for genuine default prediction.
+# Loan_Status is an approval outcome, not a default outcome.
+data_path: data/loan_data.csv
+target_column: default
+target_type: default  # default or approval
+test_size: 0.20
+validation_size: 0.20
+random_state: 42
+cv_folds: 5
+threshold_objective: f1
